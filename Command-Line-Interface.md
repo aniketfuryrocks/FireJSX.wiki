@@ -29,6 +29,17 @@
 
       path to FireJS config file
 
+`[--port]`
+
+      port for dev server, default: 5000
+
+`[--addr]`
+
+      address for dev server, default: localhost
+
+`[--disable-gzip]`
+      Disable gzip in dev server
+
 `[-V, --verbose]`
 
       print webpack stats on error
