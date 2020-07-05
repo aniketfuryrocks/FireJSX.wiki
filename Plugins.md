@@ -9,6 +9,16 @@ Plugins can be registered to FireJS using `firejsx.yml` file.
 plugins:
   - example-plugin
 ```
+## Passing Config
+
+Plugins can get config from the user through `firejsx.yml` file
+```yaml
+custom:
+  - example : "config"
+```
+
+all values of `custom` can be accessed from `this.config`
+
 ## Types
 
 <details><summary><b>PagePlugin</b></summary><br/>
