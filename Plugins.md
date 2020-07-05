@@ -11,9 +11,7 @@ plugins:
 ```
 ## Types
 
-<details>
-<summary><b>PagePlugin</b></summary>
-<br/>
+<details><summary><b>PagePlugin</b></summary><br/>
 <p>
 Using PagePlugin one can do per page actions, like providing paths and content for dynamic pages or editing the webpack config for the page.
 
@@ -27,10 +25,29 @@ constructor() {
 
 ***
 
-**onBuild** function is triggered before rendering and after webpack compiler finishes the build. The `renderPage` callback is used to provide [path](Pages-and-Paths) and content for the page.
+**onBuild** function is triggered before rendering and after webpack compiler finishes the build.
 
 ```typescript
-async onBuild(renderPage: (path: string, content: any) => void, ...extra: any): Promise<void> {}
+async onBuild(actions, info, ...extra)
+```
+
+`actions` object proerties :
+
+<details><summary>renderPage</summary><p>
+
+**Type Def**: (path: string, content?: any) => void
+
+The `renderPage` callback is used to provide [path](Pages-and-Paths) and content for the page.
+
+</p></details>
+
+**info** object type def
+```
+{
+    isSSR: boolean,
+    isPro: boolean,
+    isExported: boolean
+}
 ```
 
 ***
@@ -53,8 +70,8 @@ export default class hello extends PagePlugin {
         super("[author]/[article].js");
     }
 
-    async onBuild(renderPage) {
-        renderPage("/aniket/firejs", {name:"This is a content"})
+    async onBuild(actions,info) {
+        actions.renderPage("/aniket/firejs", {name:"This is a content"})
     }
     
     initWebpack(webpackConfig) {
@@ -79,7 +96,7 @@ Using GlobalPlugin one can perform actions in the global scope, like tweaking th
 The `server` arg is nothing but an instance of the express server.
 
 ```typescript
-initServer(server: Express.Application) {}
+initServer(server: Express.Application)
 ```
 
 ***
@@ -87,7 +104,17 @@ initServer(server: Express.Application) {}
 The `webpackConfig` object can be used to tweak the webpack configuration for each and every page.
 
 ```typescript
-initWebpack(webpackConfig: WebpackConfig) {}
+initWebpack(webpackConfig: WebpackConfig)
+```
+
+***
+
+***
+
+`postExport` function is fired after export is complete
+
+```typescript
+async postExport()
 ```
 
 ***
@@ -108,6 +135,9 @@ export default class extends GlobalPlugin {
     
     initWebpack(webpackConfig) {
        webpack.output.filename = "hello[contentHash].js"
+    }
+
+    async postExport(){
     }
 }
 ```
