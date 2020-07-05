@@ -38,6 +38,7 @@
       address for dev server, default: localhost
 
 `[--disable-gzip]`
+
       Disable gzip in dev server
 
 `[-V, --verbose]`
