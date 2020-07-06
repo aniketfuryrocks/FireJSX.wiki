@@ -12,7 +12,8 @@ plugins:
 
 Plugins can access config `firejsx.yml` through `this.config` variable
 
-** This Plugin API is only valid for <=v0.6.1. Docs for new Plugin API for v0.7.0 will be released soon**
+**This Plugin API is only valid for <=v0.6.1. Docs for new Plugin API for v0.7.0 will be released soon**
+
 ## Types
 
 <details><summary><b>PagePlugin</b></summary><br/>
