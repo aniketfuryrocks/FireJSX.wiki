@@ -20,40 +20,44 @@ $ npm install firejsx react react-dom
 
 Make dir `src/pages` in the project root. This dir will contain all the pages required for our brand-new hello world website.
 
-Make a file **404.js** in the dir. This file will be the 404 page of our website.
+Make a file **index.jsx** in the dir. This file will be the home page of our website.
 
 ```jsx
-export default () => {  
+
+import Wrap from "firejsx/Wrap";
+import {hot} from "firejsx/Hot";
+
+Wrap(() => {  
   return (
     <div>
-        <p>Welcome to 404</p>
+        <h1>My first FireJSX web page</h1>
     </div>  
   )
-}
+},hot)
 ```
 
 Add the following **script(s)** to **package.json**
 
 ```json 
 "scripts": {
-    "dev": "firejsx",  
+    "dev": "firejsx"
 }
 ```
 
 Now run using **yarn** or **npm**
 
 **yarn**
+
 ```bash
 $ yarn run dev
 ```
+
 **npm**
+
 ```bash
 $ npm run dev
 ```
-Navigate to `http://localhost:5000` and there it says `Welcome to 404`.
 
-*To change server **PORT** set env variable **PORT** to the required value*
+Navigate to URL logged into the terminal and there it says `My first FireJSX web page`.
 
-**But why 404 page?**
-
-You don't want anyone visiting your site to face a blank scary unknown page when they type in a wrong URL. So we made it **mandatory** to add a 404 page. Whenever you make a routing mistake FireJSX will fallback to the 404 page.
+**From now we will use [yarn](https://yarnpkg.com/) as our default package manager**
