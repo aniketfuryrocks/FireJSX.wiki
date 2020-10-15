@@ -1,9 +1,6 @@
 
 🏡 **[Home](Home)**
 
-<details>
-<summary><b>Getting Started</b> </summary>
-
 + 🏁 **[QuickStart](Quick-Start)**
 
 + ⚛️ **[Components](Components)**
@@ -16,15 +13,6 @@
 
 + 🔥 **[FireJSX Object](FireJSX-Object)**
 
-</summary>
-</details>
-
-<details>
-<summary><b>Advance</b></summary>
-
 + 🔌 **[Plugins](Plugins)**
 
 + 💻 **[Command Line Interface](Command-Line-Interface)**
-
-</summary>
-</details>
