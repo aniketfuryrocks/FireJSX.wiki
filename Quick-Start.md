@@ -18,7 +18,7 @@ $ npm install firejsx react react-dom
 
 ## Make A Page
 
-Make dir `src/pages` in the project root. This dir will contain all the pages required for our brand-new hello world website.
+Make dirs `src/pages` in the project root. This dir will contain all the pages required for our brand-new hello world website.
 
 Make a file **index.jsx** in the dir. This file will be the home page of our website.
 
