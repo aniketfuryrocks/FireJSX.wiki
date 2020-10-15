@@ -35,7 +35,7 @@ export default <Plugin>async function (actions:Actions, $:$) {
 
 The actions object provides you with a bunch of hooks
 
-**onBuild**
++ **onBuild**
 
 ```ts
 onBuild: (page: string, callback: (actions: {
@@ -43,26 +43,55 @@ onBuild: (page: string, callback: (actions: {
 }) => Promise<void>) => void,
 ```
 
-**initWebpack**
+Below is example from [webbuddy360.com](https://webbuddy360.com). Here we are rendering an article page to the path `/AniketFuryRocks/BEGINNERS GUIDE TO LINUX` when we're in development phase and want to test the `:author/:article` page. When we want to export the project for production we skip the rendering of the `author/article` page by passing an undefined value to `renderPage` callback.
+
+In short using `onBuild` hook you can provide paths for a template page, skip rendering for a path, or pass content to a normal page or do all to a single page. 
+
+```ts
+export default <Plugin>async function ({onBuild}, {args}) {
+    onBuild('author/article.jsx', async ({renderPage}) => {
+        if (args["--export"])
+            renderPage(undefined)
+        else
+            renderPage(`/AniketFuryRocks/BEGINNERS GUIDE TO LINUX`, {
+                POST: {
+                    TITLE: "BEGINNERS GUIDE TO LINUX",
+                    STAMP: 123123123,
+                    IMG: "https://i.pinimg.com/originals/c4/8e/95/c48e95243146b6ee2678a0609e0f6355.jpg",
+                    IMG_DESC: "Linux Distros",
+                    DESC: "The best linux distros",
+                    MD: (await axios.get("https://raw.githubusercontent.com/aniketfuryrocks/S3Encode/master/README.md")).data,
+                })
+    })
+}
+```
+
++ **initWebpack**
 
 ```ts
 initWebpack: (callback: (config: WebpackConfig) => void) => void
 ```
 
-**postExport**
+This hook provides you with webpack config which can be configured using the `config` object.
+
++ **postExport**
 
 ```ts
 postExport: (callback: () => Promise<void>) => void
 ```
 
-**postRender**
+This hook is called after export finishes. U can develop something like [S3Publish](https://www.npmjs.com/package/@firejsx/s3publish) with this hook.
+
++ **postRender**
 
 ```ts
 postRender: (page: string, callback: (html: string) => void) => void
 ```
 
-**initServer**
++ **initServer**
 
 ```ts
 initServer: (callback: (server: Application) => void) => void
 ```
+
+This hook provides you with express object.
