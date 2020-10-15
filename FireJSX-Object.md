@@ -10,7 +10,7 @@ interface FireJSX{
     prefix?: string,         // ** prefix for paths 
     staticPrefix?: string,   // ** prefix for static dir
     map?: {                  // .map.js file
-        content: any,        // conent for the current pages
+        content: any,        // content for the current pages
         chunks: PageChunks   // list of chunks needed for the current page
     },
     isSSR?: boolean,         // check if u are running on a server or on the browser
