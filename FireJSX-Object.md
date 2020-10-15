@@ -15,7 +15,7 @@ let k:
         chunks: PageChunks   // list of chunks needed for the current page
     },
     isSSR?: boolean,         // check if u are running on a server or on the browser
-    isHydrated?: boolean,    // check if your page was server side rendered
+    isHydrated?: boolean,    // check if your page was server-side rendered
     linkApi?: {              
         lock: boolean,       // *
         getMapUrl: (url: string) => string, // get path to .map.js file for a page 
@@ -28,5 +28,7 @@ let k:
     showLoader?: () => void // *
 }
 ```
+
 > `*` internal use
+
 > `**` configurable using firejsx.yml
