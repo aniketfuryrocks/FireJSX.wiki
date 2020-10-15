@@ -3,6 +3,7 @@ FireJSX gives you a global object `FireJSX` which can be reffrenced to using the
 ## Type Defination
 
 ```ts
+let FireJSX:
 {
     version?: string,        // version of FireJSX
     app?: any,               // *
