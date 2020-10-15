@@ -38,30 +38,31 @@ The actions object provides you with a bunch of hooks
 **onBuild**
 
 ```ts
-onBuild: (page: string, callback: onBuild_Callback) => void,
+onBuild: (page: string, callback: (actions: {
+    renderPage: (path: string, content?: any) => void
+}) => Promise<void>) => void,
 ```
 
 **initWebpack**
 
 ```ts
-initWebpack: (callback: initWebpack_Callback) => void
+initWebpack: (callback: (config: WebpackConfig) => void) => void
 ```
 
 **postExport**
 
 ```ts
-postExport: (callback: postExport_Callback) => void
+postExport: (callback: () => Promise<void>) => void
 ```
-
 
 **postRender**
 
 ```ts
-postRender: (page: string, callback: dom_Callback) => void
+postRender: (page: string, callback: (html: string) => void) => void
 ```
 
 **initServer**
 
 ```ts
-initServer: (callback: initServer_Callback) => void
+initServer: (callback: (server: Application) => void) => void
 ```
