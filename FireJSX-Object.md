@@ -1,4 +1,4 @@
-FireJSX gives you a global object `FireJSX` which can be reffrenced to using the `window` object as `window.FireJSX` or just `FireJSX`.
+FireJSX gives you a global object `FireJSX` which can be referenced to using the `window` object as `window.FireJSX` or just `FireJSX`.
 
 ## Type Defination
 
