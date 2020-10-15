@@ -1,8 +1,8 @@
-Follow these **2 simple steps** to get your first FireJSX site spinning.
+Create a new project with `yarn init` or `npm init`
 
 ## Install
 
-install using **yarn** or **npm**
+install FireJSX using **yarn** or **npm**
 
 **yarn**
 
@@ -18,12 +18,11 @@ $ npm install firejsx react react-dom
 
 ## Make A Page
 
-Make dirs `src/pages` in the project root. This dir will contain all the pages required for our brand-new hello world website.
+Make dirs `src/pages` in the project root. This dir will contain all the pages required for our brand-new website.
 
-Make a file **index.jsx** in the dir. This file will be the home page of our website.
+Make a file **index.jsx** in that dir. This file will be the home page of our website.
 
 ```jsx
-
 import Wrap from "firejsx/Wrap";
 import {hot} from "firejsx/Hot";
 
