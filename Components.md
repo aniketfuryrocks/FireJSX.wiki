@@ -45,4 +45,4 @@ In the above example, we've implemented `Head`, `Loader`, and `Link` components.
 
 ## LazyLoad
 
-We've decribed lazy loading in detail [here](https://github.com/eAdded/FireJSX/wiki/Lazy-Loading)
+We've described lazy loading in detail [here](https://github.com/eAdded/FireJSX/wiki/Lazy-Loading)
