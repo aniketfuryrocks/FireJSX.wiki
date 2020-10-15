@@ -53,7 +53,7 @@ You can also make this Lazy component global if you are doing many state updates
 
 If you are lazy loading a heavy component then you might want show a loading bar or text before the component renders.
 
-```
+```jsx
 const Lazy = LazyLoad(()=>import("../components/lazy"),undefined,()=>
         <div>
             Loading...
