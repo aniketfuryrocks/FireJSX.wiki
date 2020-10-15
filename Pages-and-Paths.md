@@ -1,4 +1,4 @@
-FireJS treats all the files in the **pages** dir as URL routes. A page `about.js` will be translated to `/about`.
+FireJSX treats all the files in the **pages** dir as URL routes. A page `about.js` will be translated to `/about`.
 
 The following comparison will help you understand better.
 
