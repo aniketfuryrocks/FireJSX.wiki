@@ -1,4 +1,4 @@
-Follow these **2 simple steps** to get your first FireJS site spinning.
+Follow these **2 simple steps** to get your first FireJSX site spinning.
 
 ## Install
 
