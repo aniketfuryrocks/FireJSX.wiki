@@ -8,6 +8,8 @@
 
 + ⚛️ **[Components](Components)**
 
++ 🦥 **[Lazy Loading](Lazy-Loading)**
+
 + 🛣 **[Pages and Paths](Pages-and-Paths)**
 
 + 📂 **[Dir Structure](Dir-Structure)**
@@ -24,14 +26,3 @@
 
 </summary>
 </details>
-
-<details>
-<summary><b>Tips and Tricks</b> </summary>
-<br/>
-
-+ 🦥 **[Lazy Loading](Lazy-Loading)**
- 
-</summary>
-</details>
-
-**🗒️ All examples in this documentation are written in typescript**
