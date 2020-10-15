@@ -6,11 +6,11 @@
 
 + 🏁 **[QuickStart](Quick-Start)**
 
++ ⚛️ **[Components](Components)**
+
 + 🛣 **[Pages and Paths](Pages-and-Paths)**
 
 + 📂 **[Dir Structure](Dir-Structure)**
-
-+ ⚛️ **[Components](Components)**
 
 </summary>
 </details>
