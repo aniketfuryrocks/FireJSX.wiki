@@ -14,7 +14,7 @@ We prefer plugins to use the `custom` block from `firejsx.yml`
 
 ## Type Defination
 
-Read the full type definition [here](src/types/Plugin.d.ts) and related [here](src/FireJSX.ts)
+Read the full type definition [here](/src/types/Plugin.d.ts) and related [here](/src/FireJSX.ts)
 
 ## Defining
 
