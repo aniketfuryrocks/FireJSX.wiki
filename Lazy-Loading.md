@@ -49,6 +49,19 @@ Wrap(() => {
 
 You can also make this Lazy component global if you are doing many state updates.
 
+## Loading Bar
+
+If you are lazy loading a heavy component then you might want show a loading bar or text before the component renders.
+
+```
+const Lazy = LazyLoad(()=>import("../components/lazy"),undefined,()=>
+        <div>
+            Loading...
+        </div>
+    )
+```
+
+
 ## SSR lazy components
 
 To server side render a lazy component you have to add the following to the `LazyLoad` function
