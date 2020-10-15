@@ -1,4 +1,4 @@
-**Plugins** provides a way to expand and customize FireJSX. They can be used to fetch and pass data to pages or listen to events or do much more.
+**Plugins** provides a way to expand and customize FireJSX. They can be used to fetch and pass data to pages or listen to events or do much more. An example can found [here](https://github.com/eAdded/FireJSX-Examples)
 
 ## Registering
 
