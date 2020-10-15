@@ -12,6 +12,8 @@
 
 Make a page `coms` in your pages dir.
 
+> Note you need to restart FireJSX to let the new page take effect
+
 *coms.jsx*
 
 ```jsx
