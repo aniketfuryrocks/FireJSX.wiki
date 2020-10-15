@@ -1,4 +1,4 @@
-**Plugins** are a way to expand and customize FireJSX. They can be used to fetch and pass data to pages or listen to events or do much more.
+**Plugins** provides a way to expand and customize FireJSX. They can be used to fetch and pass data to pages or listen to events or do much more.
 
 ## Registering
 
@@ -43,7 +43,7 @@ onBuild: (page: string, callback: (actions: {
 }) => Promise<void>) => void,
 ```
 
-Below is example from [webbuddy360.com](https://webbuddy360.com). Here we are rendering an article page to the path `/AniketFuryRocks/BEGINNERS GUIDE TO LINUX` when we're in development phase and want to test the `:author/:article` page. When we want to export the project for production we skip the rendering of the `author/article` page by passing an undefined value to `renderPage` callback.
+Below is an example from [webbuddy360.com](https://webbuddy360.com). Here we are rendering an article page to the path `/AniketFuryRocks/BEGINNERS GUIDE TO LINUX` when we're in development phase and want to test the `:author/:article` page. When we want to export the project for production we skip the rendering of the `author/article` page by passing an undefined value to `renderPage` callback.
 
 In short using `onBuild` hook you can provide paths for a template page, skip rendering for a path, or pass content to a normal page or do all to a single page. 
 
