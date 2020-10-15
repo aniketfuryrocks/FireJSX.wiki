@@ -14,6 +14,8 @@
 
 + 📂 **[Dir Structure](Dir-Structure)**
 
++ 🔥 **[FireJSX Object](FireJSX Object)**
+
 </summary>
 </details>
 
