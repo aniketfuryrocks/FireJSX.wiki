@@ -30,3 +30,38 @@ export default <Plugin>async function (actions:Actions, $:$) {
 
 }
 ```
+
+## Actions
+
+The actions object provides you with a bunch of hooks
+
+**onBuild**
+
+```ts
+onBuild: (page: string, callback: onBuild_Callback) => void,
+```
+
+**initWebpack**
+
+```ts
+initWebpack: (callback: initWebpack_Callback) => void
+```
+
+**postExport**
+
+```ts
+postExport: (callback: postExport_Callback) => void
+```
+
+
+**postRender**
+
+```ts
+postRender: (page: string, callback: dom_Callback) => void
+```
+
+**initServer**
+
+```ts
+initServer: (callback: initServer_Callback) => void
+```
