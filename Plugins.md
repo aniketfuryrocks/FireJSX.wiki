@@ -20,9 +20,9 @@ Read the full type definition [here](/eAdded/FireJSX/blob/master/src/types/Plugi
 
 One can write plugins by exporting a function as default, much like writing react functional components.
 
-The function looks something like this in type script
+The function looks something like this in typescript
 
-```
+```ts
 import {Actions, Plugin} from "firejsx/types/Plugin";
 import {$} from "firejsx/FireJSX";
 
