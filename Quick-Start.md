@@ -25,16 +25,13 @@ Make dirs `src/pages` in the project root. This dir will contain all the pages r
 Make a file **index.jsx** in that dir. This file will be the home page of our website.
 
 ```jsx
-import Wrap from "firejsx/Wrap";
-import {hot} from "firejsx/Hot";
-
-Wrap(() => {  
+export default function() {
   return (
     <div>
         <h1>My first FireJSX web page</h1>
     </div>  
   )
-},hot)
+}
 ```
 
 Add the following **script(s)** to **package.json**
