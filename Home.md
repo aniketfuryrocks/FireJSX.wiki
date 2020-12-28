@@ -1,8 +1,8 @@
 # Welcome to FireJSX Wiki 📚
 
-> The wiki is in a very early stage
+> The Documentation is currently outdated and requires revisions.
+> Windows is currently unsupported.
 
-The Doucmentation is currently outdated and requires revisions.
 Consider contributing.
 
 Read the [Readme](https://github.com/eAdded/FireJSX) for a brief introduction.
