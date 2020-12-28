@@ -2,6 +2,7 @@
 
 > The Documentation is currently outdated and requires revisions.
 > Windows is currently unsupported.
+> If you are on windows 10 pro, try using wsl. Check issue [here](https://github.com/aniketfuryrocks/FireJSX/issues/12#issue-775380097)
 
 Consider contributing.
 
