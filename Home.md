@@ -1,11 +1,8 @@
 # Welcome to FireJSX Wiki 📚
 
-> Windows is currently unsupported.
-> If you are on windows 10 pro, try using wsl. Check issue [here](https://github.com/aniketfuryrocks/FireJSX/issues/12#issue-775380097)
-
-Consider contributing.
+> This documentation is currently incomplete. Consider contributing.
 
 Read the [Readme](https://github.com/eAdded/FireJSX) for a brief introduction.
-Go through the [QuickStart](Quick-Start) guide for getting started. We expect you to have some brief understanding of react before moving ahead.
+Go through the [QuickStart](Quick-Start) guide for getting started. We expect you to have a brief understanding of React, NodeJS, and Yarn.
 
 Follow the sidebar for a detailed topic wise description
